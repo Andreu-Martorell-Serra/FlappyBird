@@ -1,0 +1,27 @@
+[gd_scene format=3 uid="uid://d02tne1hvhj05"]
+
+[ext_resource type="Texture2D" uid="uid://dvdtv7dl6tgy" path="res://flappy_bird_assets/restart.png" id="1_y26ei"]
+[ext_resource type="Script" uid="uid://ftfy4masvhe5" path="res://scripts/game_over.gd" id="1_yxx3c"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ggndv"]
+texture = ExtResource("1_y26ei")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ixwyh"]
+texture = ExtResource("1_y26ei")
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_sk62i"]
+texture = ExtResource("1_y26ei")
+
+[node name="GameOver" type="CanvasLayer" unique_id=923469284]
+script = ExtResource("1_yxx3c")
+
+[node name="RestartButton" type="Button" parent="." unique_id=1293808614]
+offset_left = 342.0
+offset_top = 350.0
+offset_right = 502.0
+offset_bottom = 413.0
+theme_override_styles/normal = SubResource("StyleBoxTexture_ggndv")
+theme_override_styles/pressed = SubResource("StyleBoxTexture_ixwyh")
+theme_override_styles/hover = SubResource("StyleBoxTexture_sk62i")
+
+[connection signal="pressed" from="RestartButton" to="." method="_on_restart_button_pressed"]

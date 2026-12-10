@@ -1,0 +1,8 @@
+# Godot editor cache and imported files
+.godot/
+
+# Local release builds and archives
+/Games/
+
+# Legacy export output directory
+/flappy_bird_games/
